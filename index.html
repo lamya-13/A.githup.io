@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Abdullah</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #0f0f0f;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .card {
+      background: #1c1c1c;
+      padding: 30px;
+      border-radius: 20px;
+      width: 320px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    }
+
+    img {
+      width: 120px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #FFD700;
+      margin: 10px 0;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .yes {
+      background: #FFD700;
+      color: black;
+    }
+
+    .no {
+      background: #444;
+      color: white;
+    }
+
+    .message {
+      white-space: pre-line;
+      display: none;
+      margin-top: 15px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <!-- غيري رابط الصورة لأي باتمان كيوت -->
+  <img src="https://i.imgur.com/4AiXzf8.png" alt="Batman Cute">
+
+  <h1>هابي بيرثداي عبدالله 🦇</h1>
+  <p>تحبني؟ 👀🖤</p>
+
+  <div id="buttons">
+    <button class="yes" onclick="showLove()">ايه أحبك</button>
+    <button class="no" onclick="forceLove()">لا</button>
+  </div>
+
+  <div id="loveMessage" class="message">
+كل سنة وأيامك أجمل  
+يا أنيس روحي وأعز ما أملك  
+
+دامك زرعت الحب في داخلي ورد  
+أنا مابي غيرك من الناس يسقيه  
+
+وتراك الفارق اللي ما يجي مثلك ولا شرواك  
+طيّب، سنافي، محزم لي، ومعشوق  
+
+أحبك باتماني 🦇🖤
+  </div>
+
+  <div id="forceMessage" class="message">
+الا تحبني غصب 😌🖤
+<br><br>
+<button class="yes" onclick="showLove()">أحبك خلاص</button>
+  </div>
+</div>
+
+<script>
+  function showLove() {
+    document.getElementById("loveMessage").style.display = "block";
+    document.getElementById("forceMessage").style.display = "none";
+    document.getElementById("buttons").style.display = "none";
+  }
+
+  function forceLove() {
+    document.getElementById("forceMessage").style.display = "block";
+    document.getElementById("loveMessage").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
